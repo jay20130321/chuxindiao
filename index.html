@@ -2,13 +2,48 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
-  <meta http-equiv="Pragma" content="no-cache" />
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
-  <title>楚新钓 · 万钧江湖</title>
-  <meta name="description" content="楚新钓独立站：拉力垂钓、手机操控、世界聊天与好友同钓。" />
+  <title>楚新钓网页版 - 免费在线钓鱼游戏｜万钧江湖</title>
+  <meta name="description" content="楚新钓网页版免费在线玩：拉力垂钓、Boss讨伐、潜龙钓法、世界聊天与好友同钓。手机电脑都能开，无需下载安装。" />
+  <meta name="keywords" content="楚新钓,楚新钓网页版,楚新钓在线玩,钓鱼游戏,在线钓鱼,万钧江湖,免费钓鱼游戏,网页钓鱼" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <meta name="author" content="楚新钓独立站" />
+  <link rel="canonical" href="https://jay20130321.github.io/chuxindiao/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:site_name" content="楚新钓 · 万钧江湖" />
+  <meta property="og:title" content="楚新钓网页版 - 免费在线钓鱼游戏" />
+  <meta property="og:description" content="拉力垂钓、Boss讨伐、潜龙钓法、世界聊天。手机电脑都能玩，点开即玩。" />
+  <meta property="og:url" content="https://jay20130321.github.io/chuxindiao/" />
+  <meta property="og:image" content="https://jay20130321.github.io/chuxindiao/play/index.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="楚新钓网页版 - 免费在线钓鱼游戏" />
+  <meta name="twitter:description" content="拉力垂钓、Boss讨伐、潜龙钓法。点开即玩，无需下载。" />
+  <meta name="twitter:image" content="https://jay20130321.github.io/chuxindiao/play/index.png" />
+  <link rel="icon" href="./play/index.icon.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "楚新钓 · 万钧江湖",
+    "alternateName": ["楚新钓", "楚新钓网页版", "万钧江湖"],
+    "description": "免费在线钓鱼游戏：拉力垂钓、Boss讨伐、潜龙钓法、世界聊天与好友同钓。支持手机与电脑网页游玩。",
+    "url": "https://jay20130321.github.io/chuxindiao/",
+    "image": "https://jay20130321.github.io/chuxindiao/play/index.png",
+    "genre": ["钓鱼", "动作", "角色养成"],
+    "gamePlatform": ["Web Browser", "Mobile Web"],
+    "applicationCategory": "Game",
+    "operatingSystem": "Any",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "CNY",
+      "availability": "https://schema.org/InStock"
+    },
+    "inLanguage": "zh-CN"
+  }
+  </script>
   <script>
-  // 根目录曾误放整包游戏；带旧 ?v= 书签的人直接送进 /play/ 并清缓存
   !function () {
     try {
       var p = new URLSearchParams(location.search);
@@ -41,6 +76,9 @@
     #gameFrame { flex:1; width:100%; border:0; min-height:70vh; background:#000; }
     footer { padding:.75rem 1.25rem; font-size:.75rem; opacity:.65; border-top:1px solid #1a3344; }
     .note { max-width:720px; margin:0 auto; padding:1rem 1.25rem; color:#b7c6d0; font-size:.9rem; line-height:1.5; }
+    .about { max-width:720px; margin:0 auto; padding:0 1.25rem 1rem; color:#b7c6d0; font-size:.9rem; line-height:1.65; }
+    .about h2 { margin:0 0 .4rem; font-size:1rem; color:var(--accent); font-weight:600; }
+    .about ul { margin:.35rem 0 0; padding-left:1.2rem; }
     .share { max-width:720px; margin:0 auto 0.5rem; padding:0 1.25rem 1rem; display:flex; gap:.5rem; flex-wrap:wrap; align-items:center; }
     .share label { font-size:.85rem; color:var(--accent); white-space:nowrap; }
     .share input { flex:1; min-width:180px; background:#0a1a22; border:1px solid #3a5566; color:var(--fg);
@@ -52,13 +90,22 @@
     <header>
       <div>
         <h1>楚新钓 · 万钧江湖</h1>
-        <p>独立站 · 手机/电脑 · 世界聊天 · 邀请好友同钓</p>
+        <p>免费网页钓鱼游戏 · 手机/电脑 · 世界聊天 · 邀请好友同钓</p>
       </div>
       <div class="actions">
         <a class="btn" id="playBtn" href="./play/?fresh=1&purge=1">立即开玩</a>
         <a class="btn ghost" href="./play/?fresh=1&purge=1" target="_blank" rel="noopener">新窗口</a>
       </div>
     </header>
+    <section class="about" aria-label="关于楚新钓">
+      <h2>关于楚新钓网页版</h2>
+      <p>「楚新钓」是一款免费在线钓鱼游戏（网页版即可玩，无需下载安装）。在多座岛屿拉力搏鱼，挑战 Boss、解锁降鱼 / 拓朴 / 潜龙 / 登仙等钓法，还能世界聊天、邀请好友同钓。</p>
+      <ul>
+        <li>关键词：楚新钓、楚新钓网页版、在线钓鱼、免费钓鱼游戏、万钧江湖</li>
+        <li>入口：本站首页，或直接打开 <a href="./play/?fresh=1&purge=1" style="color:var(--accent)">/play/</a> 开始游戏</li>
+        <li>若画面卡住，请点下方「强制刷新」清缓存后再进</li>
+      </ul>
+    </section>
     <p class="note">请从 <strong style="color:var(--accent)">/play/</strong> 进入游戏。若卡住请点「强制刷新」。布局页会显示包号，需为最新号。</p>
     <div class="share">
       <label for="shareUrl">网页版网址</label>
@@ -69,7 +116,7 @@
     <main>
       <iframe id="gameFrame" title="楚新钓游戏" src="about:blank" allow="autoplay; fullscreen; gamepad" allowfullscreen></iframe>
     </main>
-    <footer>© 楚新钓独立站 · 非第三方游戏聚合平台</footer>
+    <footer>© 楚新钓独立站 · 免费在线钓鱼游戏 · 非第三方游戏聚合平台</footer>
   </div>
   <script>
     (function () {
