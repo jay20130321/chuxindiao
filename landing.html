@@ -1,46 +1,37 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
-  <title>楚新钓网页版 - 免费在线钓鱼游戏｜万钧江湖</title>
-  <meta name="description" content="楚新钓网页版免费在线玩：拉力垂钓、Boss讨伐、潜龙钓法、世界聊天与好友同钓。手机电脑都能开，无需下载安装。" />
-  <meta name="keywords" content="楚新钓,楚新钓网页版,楚新钓在线玩,钓鱼游戏,在线钓鱼,万钧江湖,免费钓鱼游戏,网页钓鱼" />
+  <title>Chu Xin Diao Web - Free Online Fishing Game</title>
+  <meta name="description" content="Play Chu Xin Diao free in your browser: tension fishing, bosses, Qianlong techniques, world chat. Phone &amp; PC, no download." />
+  <meta name="keywords" content="Chu Xin Diao,fishing game,online fishing,web fishing,楚新钓,楚新钓网页版,免费钓鱼游戏" />
   <meta name="robots" content="index,follow,max-image-preview:large" />
-  <meta name="author" content="楚新钓独立站" />
   <link rel="canonical" href="https://jay20130321.github.io/chuxindiao/" />
   <meta property="og:type" content="website" />
-  <meta property="og:locale" content="zh_CN" />
-  <meta property="og:site_name" content="楚新钓 · 万钧江湖" />
-  <meta property="og:title" content="楚新钓网页版 - 免费在线钓鱼游戏" />
-  <meta property="og:description" content="拉力垂钓、Boss讨伐、潜龙钓法、世界聊天。手机电脑都能玩，点开即玩。" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="zh_CN" />
+  <meta property="og:site_name" content="Chu Xin Diao" />
+  <meta property="og:title" content="Chu Xin Diao Web - Free Online Fishing Game" />
+  <meta property="og:description" content="Tension fishing, bosses, Qianlong techniques, world chat. Play instantly in the browser." />
   <meta property="og:url" content="https://jay20130321.github.io/chuxindiao/" />
   <meta property="og:image" content="https://jay20130321.github.io/chuxindiao/play/index.png" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="楚新钓网页版 - 免费在线钓鱼游戏" />
-  <meta name="twitter:description" content="拉力垂钓、Boss讨伐、潜龙钓法。点开即玩，无需下载。" />
-  <meta name="twitter:image" content="https://jay20130321.github.io/chuxindiao/play/index.png" />
   <link rel="icon" href="./play/index.icon.png" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "VideoGame",
-    "name": "楚新钓 · 万钧江湖",
-    "alternateName": ["楚新钓", "楚新钓网页版", "万钧江湖"],
-    "description": "免费在线钓鱼游戏：拉力垂钓、Boss讨伐、潜龙钓法、世界聊天与好友同钓。支持手机与电脑网页游玩。",
+    "name": "Chu Xin Diao",
+    "alternateName": ["楚新钓", "楚新钓网页版", "Wan Jun Waters"],
+    "description": "Free browser fishing game with tension fights, bosses, techniques, and co-op chat.",
     "url": "https://jay20130321.github.io/chuxindiao/",
     "image": "https://jay20130321.github.io/chuxindiao/play/index.png",
-    "genre": ["钓鱼", "动作", "角色养成"],
+    "genre": ["Fishing", "Action", "RPG"],
     "gamePlatform": ["Web Browser", "Mobile Web"],
     "applicationCategory": "Game",
     "operatingSystem": "Any",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "CNY",
-      "availability": "https://schema.org/InStock"
-    },
-    "inLanguage": "zh-CN"
+    "inLanguage": ["en", "zh-CN", "ja"],
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock" }
   }
   </script>
   <script>
@@ -59,7 +50,7 @@
   }();
   </script>
   <style>
-    :root { --bg:#07141c; --fg:#e8f0f5; --accent:#d4a84b; --card:#0e2430; }
+    :root { --bg:#07141c; --fg:#e8f0f5; --accent:#d4a84b; }
     * { box-sizing: border-box; }
     html, body { margin:0; height:100%; background:var(--bg); color:var(--fg);
       font-family: "PingFang SC", "Noto Sans SC", system-ui, sans-serif; }
@@ -68,17 +59,17 @@
       justify-content:space-between; border-bottom:1px solid #1a3344; background:linear-gradient(180deg,#0c1e28,#07141c); }
     header h1 { margin:0; font-size:1.25rem; letter-spacing:.04em; color:var(--accent); font-weight:600; }
     header p { margin:0; opacity:.8; font-size:.85rem; }
-    .actions { display:flex; gap:.5rem; flex-wrap:wrap; }
+    .actions { display:flex; gap:.5rem; flex-wrap:wrap; align-items:center; }
     a.btn, button.btn { appearance:none; border:0; cursor:pointer; text-decoration:none;
       background:var(--accent); color:#1a1205; font-weight:700; padding:.55rem 1rem; border-radius:8px; font-size:.95rem; }
-    a.btn.ghost { background:transparent; color:var(--fg); border:1px solid #3a5566; }
+    a.btn.ghost, button.btn.ghost { background:transparent; color:var(--fg); border:1px solid #3a5566; }
+    select.lang { background:#0a1a22; color:var(--fg); border:1px solid #3a5566; border-radius:8px; padding:.45rem .6rem; }
     main { flex:1; display:flex; flex-direction:column; }
     #gameFrame { flex:1; width:100%; border:0; min-height:70vh; background:#000; }
     footer { padding:.75rem 1.25rem; font-size:.75rem; opacity:.65; border-top:1px solid #1a3344; }
-    .note { max-width:720px; margin:0 auto; padding:1rem 1.25rem; color:#b7c6d0; font-size:.9rem; line-height:1.5; }
-    .about { max-width:720px; margin:0 auto; padding:0 1.25rem 1rem; color:#b7c6d0; font-size:.9rem; line-height:1.65; }
+    .note, .about { max-width:720px; margin:0 auto; padding:1rem 1.25rem; color:#b7c6d0; font-size:.9rem; line-height:1.55; }
+    .about { padding-top:0; }
     .about h2 { margin:0 0 .4rem; font-size:1rem; color:var(--accent); font-weight:600; }
-    .about ul { margin:.35rem 0 0; padding-left:1.2rem; }
     .share { max-width:720px; margin:0 auto 0.5rem; padding:0 1.25rem 1rem; display:flex; gap:.5rem; flex-wrap:wrap; align-items:center; }
     .share label { font-size:.85rem; color:var(--accent); white-space:nowrap; }
     .share input { flex:1; min-width:180px; background:#0a1a22; border:1px solid #3a5566; color:var(--fg);
@@ -89,37 +80,98 @@
   <div class="wrap">
     <header>
       <div>
-        <h1>楚新钓 · 万钧江湖</h1>
-        <p>免费网页钓鱼游戏 · 手机/电脑 · 世界聊天 · 邀请好友同钓</p>
+        <h1 id="brand">Chu Xin Diao</h1>
+        <p id="tagline">Free web fishing · Phone/PC · World chat · Invite friends</p>
       </div>
       <div class="actions">
-        <a class="btn" id="playBtn" href="./play/?fresh=1&purge=1">立即开玩</a>
-        <a class="btn ghost" href="./play/?fresh=1&purge=1" target="_blank" rel="noopener">新窗口</a>
+        <label for="langSel" style="font-size:.85rem;opacity:.85" id="langLab">Language</label>
+        <select id="langSel" class="lang" aria-label="Language">
+          <option value="en">English</option>
+          <option value="zh">简体中文</option>
+          <option value="ja">日本語</option>
+        </select>
+        <a class="btn" id="playBtn" href="./play/?fresh=1&purge=1">Play Now</a>
+        <a class="btn ghost" id="newWinBtn" href="./play/?fresh=1&purge=1" target="_blank" rel="noopener">New Window</a>
       </div>
     </header>
-    <section class="about" aria-label="关于楚新钓">
-      <h2>关于楚新钓网页版</h2>
-      <p>「楚新钓」是一款免费在线钓鱼游戏（网页版即可玩，无需下载安装）。在多座岛屿拉力搏鱼，挑战 Boss、解锁降鱼 / 拓朴 / 潜龙 / 登仙等钓法，还能世界聊天、邀请好友同钓。</p>
-      <ul>
-        <li>关键词：楚新钓、楚新钓网页版、在线钓鱼、免费钓鱼游戏、万钧江湖</li>
-        <li>入口：本站首页，或直接打开 <a href="./play/?fresh=1&purge=1" style="color:var(--accent)">/play/</a> 开始游戏</li>
-        <li>若画面卡住，请点下方「强制刷新」清缓存后再进</li>
-      </ul>
+    <section class="about" aria-label="About">
+      <h2 id="aboutTitle">About Chu Xin Diao (Web)</h2>
+      <p id="aboutBody">Free browser fishing game—no install. Fight fish with tension control, hunt bosses, unlock techniques, and chat online.</p>
     </section>
-    <p class="note">请从 <strong style="color:var(--accent)">/play/</strong> 进入游戏。若卡住请点「强制刷新」。布局页会显示包号，需为最新号。</p>
+    <p class="note" id="note">Enter via <strong style="color:var(--accent)">/play/</strong>. If stuck, tap Hard Refresh.</p>
     <div class="share">
-      <label for="shareUrl">网页版网址</label>
+      <label for="shareUrl" id="shareLab">Web URL</label>
       <input id="shareUrl" type="text" readonly value="" />
-      <button type="button" class="btn" id="copyUrlBtn">复制网址</button>
-      <button type="button" class="btn ghost" id="hardRefreshBtn">强制刷新</button>
+      <button type="button" class="btn" id="copyUrlBtn">Copy URL</button>
+      <button type="button" class="btn ghost" id="hardRefreshBtn">Hard Refresh</button>
     </div>
     <main>
-      <iframe id="gameFrame" title="楚新钓游戏" src="about:blank" allow="autoplay; fullscreen; gamepad" allowfullscreen></iframe>
+      <iframe id="gameFrame" title="Chu Xin Diao" src="about:blank" allow="autoplay; fullscreen; gamepad" allowfullscreen></iframe>
     </main>
-    <footer>© 楚新钓独立站 · 免费在线钓鱼游戏 · 非第三方游戏聚合平台</footer>
+    <footer id="foot">© Chu Xin Diao · Free online fishing · Not a third-party aggregator</footer>
   </div>
   <script>
     (function () {
+      var I18N = {
+        en: {
+          brand: "Chu Xin Diao", tagline: "Free web fishing · Phone/PC · World chat · Invite friends",
+          lang: "Language", play: "Play Now", nw: "New Window",
+          aboutTitle: "About Chu Xin Diao (Web)",
+          aboutBody: "Free browser fishing game—no install. Fight fish with tension control, hunt bosses, unlock techniques, and chat online.",
+          note: "Enter via /play/. If stuck, tap Hard Refresh.",
+          share: "Web URL", copy: "Copy URL", copied: "Copied", hard: "Hard Refresh",
+          foot: "© Chu Xin Diao · Free online fishing · Not a third-party aggregator",
+          title: "Chu Xin Diao Web - Free Online Fishing Game"
+        },
+        zh: {
+          brand: "楚新钓 · 万钧江湖", tagline: "免费网页钓鱼 · 手机/电脑 · 世界聊天 · 邀请好友同钓",
+          lang: "语言", play: "立即开玩", nw: "新窗口",
+          aboutTitle: "关于楚新钓网页版",
+          aboutBody: "「楚新钓」免费在线钓鱼，无需下载。拉力搏鱼、挑战 Boss、解锁钓法，还能世界聊天、邀请好友同钓。",
+          note: "请从 /play/ 进入游戏。若卡住请点「强制刷新」。",
+          share: "网页版网址", copy: "复制网址", copied: "已复制", hard: "强制刷新",
+          foot: "© 楚新钓独立站 · 免费在线钓鱼游戏 · 非第三方游戏聚合平台",
+          title: "楚新钓网页版 - 免费在线钓鱼游戏｜万钧江湖"
+        },
+        ja: {
+          brand: "楚新釣", tagline: "無料ブラウザ釣り · スマホ/PC · チャット · 友達招待",
+          lang: "言語", play: "今すぐ遊ぶ", nw: "新しい窓",
+          aboutTitle: "楚新釣（Web）について",
+          aboutBody: "インストール不要の無料ブラウザ釣り。テンション勝負、ボス討伐、釣法解放、オンラインチャット。",
+          note: "/play/ から入場。固まったら強制更新を押してください。",
+          share: "URL", copy: "コピー", copied: "コピー済み", hard: "強制更新",
+          foot: "© 楚新釣 · 無料オンライン釣り",
+          title: "楚新釣 Web - 無料オンライン釣りゲーム"
+        }
+      };
+      function savedLang() {
+        try { return localStorage.getItem("chuxindiao_portal_lang") || "en"; } catch (e) { return "en"; }
+      }
+      function applyLang(code) {
+        var t = I18N[code] || I18N.en;
+        document.documentElement.lang = code === "zh" ? "zh-CN" : code;
+        document.title = t.title;
+        document.getElementById("brand").textContent = t.brand;
+        document.getElementById("tagline").textContent = t.tagline;
+        document.getElementById("langLab").textContent = t.lang;
+        document.getElementById("playBtn").textContent = t.play;
+        document.getElementById("newWinBtn").textContent = t.nw;
+        document.getElementById("aboutTitle").textContent = t.aboutTitle;
+        document.getElementById("aboutBody").textContent = t.aboutBody;
+        document.getElementById("note").innerHTML = t.note.replace("/play/", '<strong style="color:var(--accent)">/play/</strong>');
+        document.getElementById("shareLab").textContent = t.share;
+        document.getElementById("copyUrlBtn").textContent = t.copy;
+        document.getElementById("hardRefreshBtn").textContent = t.hard;
+        document.getElementById("foot").textContent = t.foot;
+        document.getElementById("langSel").value = code;
+        try { localStorage.setItem("chuxindiao_portal_lang", code); } catch (e) {}
+      }
+      var lang = savedLang();
+      applyLang(lang);
+      document.getElementById("langSel").addEventListener("change", function () {
+        applyLang(this.value);
+      });
+
       var input = document.getElementById("shareUrl");
       var btn = document.getElementById("copyUrlBtn");
       var hardBtn = document.getElementById("hardRefreshBtn");
@@ -136,6 +188,8 @@
         var qs = url.split("?")[1] || "fresh=1&purge=1";
         frame.src = "./play/?" + qs;
         if (playBtn) playBtn.href = "./play/?" + qs;
+        var nw = document.getElementById("newWinBtn");
+        if (nw) nw.href = "./play/?" + qs;
       }
       apply("");
       function pickV(arr) {
@@ -162,8 +216,9 @@
           navigator.clipboard.writeText(url).then(function () { ok = true; }).catch(function () {});
         }
         try { ok = document.execCommand("copy") || ok; } catch (e) {}
-        btn.textContent = ok || document.getSelection().toString() === url ? "已复制" : "请手动复制";
-        setTimeout(function () { btn.textContent = "复制网址"; }, 1600);
+        var t = I18N[document.getElementById("langSel").value] || I18N.en;
+        btn.textContent = ok || document.getSelection().toString() === url ? t.copied : t.copy;
+        setTimeout(function () { btn.textContent = t.copy; }, 1600);
       }
       btn.addEventListener("click", copy);
       hardBtn.addEventListener("click", function () {
